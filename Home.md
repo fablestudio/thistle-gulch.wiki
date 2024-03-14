@@ -3,7 +3,7 @@ This project consists of two parts that work together: The [Thistle Gulch Simula
 # [[Dependencies]]
 You will want to make sure you have all necessary dependencies including, python > 3.10, poetry, OpenAI API (by default), and the itch.io app and access to the runtime before you get started.
 
-# [Quick Start]()
+# [Quick Start](/fablestudio/thistle-gulch)
 The README contains a Quickstart section that will setup the default SAGA using GPT-3.5-turbo.
 
 # [[Runtime]] Documentation
