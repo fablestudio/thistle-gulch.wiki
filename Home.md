@@ -1,4 +1,4 @@
-# About
+# About Thistle Gulch
 This project consists of two parts that work together: The [Thistle Gulch Simulation](https://fablestudio.itch.io/thistle-gulch) running in a 3D game engine we call a "Runtime" and a python bridge (referred to simply as the "Bridge" from here on out) that acts similar to a client for the Runtime. While each CAN be run independently - for the proper functioning, you will need both parts.
 
 # [[Dependencies]]
