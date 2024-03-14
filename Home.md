@@ -6,7 +6,7 @@ This project consists of two parts that work together: The [Thistle Gulch Simula
 The Thistle Gulch Runtime is a standalone application that provides a 3D world to visualize and execute the actions chosen by SAGA and/or the thistle-gulch Bridge.
 
 # [[Bridge]] Documentation
-The Bridge also leverages our [open-source SAGA python library] (https://github.com/fablestudio/fable-saga) to generate actions and conversations. The Bridge allows many aspects of the simulation to be customized or overridden by manipulating the metadata and/or prompts that are sent to SAGA. 
+The Bridge also leverages our [open-source SAGA python library](https://github.com/fablestudio/fable-saga) to generate actions and conversations. The Bridge allows many aspects of the simulation to be customized or overridden by manipulating the metadata and/or prompts that are sent to SAGA. 
 
 
 
