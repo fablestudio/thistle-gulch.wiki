@@ -43,3 +43,5 @@ Just a recommendation for our internal team who want to get this setup. Communit
   - module > thistle_gulch.bridge
   - Script parameters > –runtime "PATH_TO_ITCHIO_DIR/ThistleGulch.exe -agents wyatt_cooper"
   - Working directory: PATH_TO_thistle-gulch\python
+
+![Pycharm Run Config](assets/images/pycharm-run-config.png)
