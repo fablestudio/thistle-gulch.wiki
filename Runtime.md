@@ -7,7 +7,7 @@ The default controls are based on popular “strategy” style games:
 * Hold Shift to move fast.
 * Left-Click on objects to interact with their context menu and re-center the camera pivot.
 * Right-Click or ESC to close menus.
-* A detailed list of controls is available in the Settings menu (gear icon.)
+* A detailed list of controls is available in the [Settings](https://github.com/fablestudio/thistle-gulch/wiki/Runtime#settings) menu.
 
 ## Alternate Cameras
 ![Camera Icon](assets/images/camera.png)
