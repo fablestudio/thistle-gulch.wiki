@@ -15,11 +15,11 @@ Install Poetry and Dependencies
 -----
 * Download and install the latest [Poetry](https://python-poetry.org/docs/#installing-with-the-official-installer)
 * Add poetry to your **Path** environment variable (e.g. `C:\Users\Username\AppData\Roaming\pypoetry\venv\Scripts`)
-* Run this command in the `thistle-gulch/python folder`: `poetry install`
+* Run this command in the `thistle-gulch/python` folder: `poetry install`
 
 Configure OpenAI
 ---------
-In order to avoid having to pass the OPENAI_API_KEY to the demo every time, you can set it as an environment variable.
+In order to avoid having to pass the **OPENAI_API_KEY** to the demo every time, you can set it as an environment variable.
 * WINDOWS: Create a System environment variable called **OPENAI_API_KEY** and paste your API key into the value field
 * ELSEWHERE: Creating a .env file or adding it to your bash profile should work. Many IDEs also have a way to set environment variables.
 
@@ -34,14 +34,14 @@ Using PyCharm (optional)
 --------
 Just a recommendation for our internal team who want to get this setup. Community folks can use any IDE you want.
 * Download and install the latest [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/other.html)
-* Open fable-generative-agents in PyCharm
+* Open thistle-gulch in PyCharm
 * Configure interpreter: 
-  - Settings > Project > Python Interpreter > Add Interpreter > Add Local Interpreter > Virtualenv Environment > Existing > 3-dot menu > Locate the python.exe that was installed in the .venv folder - e.g. thistle-gulch\python\.venv\Scripts\python.exe
+  - Settings > Project > Python Interpreter > Add Interpreter > Add Local Interpreter > Virtualenv Environment > Existing > 3-dot menu > Locate the python.exe that was installed in the .venv folder - e.g. `thistle-gulch\python\\.venv\Scripts\python.exe`
 * Create a Run configuration
   - Run > Edit Configurations > Add New Configuration
-  - Python > Choose the python.exe in the .venv directory - e.g. thistle-gulch\python\.venv\Scripts\python.exe
-  - module > thistle_gulch.bridge
-  - Script parameters > –runtime "PATH_TO_ITCHIO_DIR/ThistleGulch.exe -agents wyatt_cooper"
-  - Working directory: PATH_TO_thistle-gulch\python
+  - Python > Choose the python.exe in the .venv directory - e.g. `thistle-gulch\python\\.venv\Scripts\python.exe`
+  - module > `thistle_gulch.bridge`
+  - Script parameters > `–runtime "PATH_TO_ITCHIO_DIR/ThistleGulch.exe -agents wyatt_cooper"`
+  - Working directory: `PATH_TO_thistle-gulch\python`
 
 ![Pycharm Run Config](assets/images/pycharm-run-config.png)
