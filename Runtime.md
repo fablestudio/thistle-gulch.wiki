@@ -1,4 +1,4 @@
-The Thistle Gulch Runtime is a standalone application that provides a 3D world to visualize and execute the actions chosen by the thistle-gulch Bridge/SAGA. The Runtime application is launched from the command line using the `–runtime` flag with either the `thistle_gulch.bridge` or `run_demos` module. Various additional flags may be provided to the Runtime when launching from the command line - see the [README](https://github.com/fablestudio/thistle-gulch) for a full list of flags.
+The [Thistle Gulch Runtime](https://fablestudio.itch.io/thistle-gulch) is a standalone application that provides a 3D world to visualize and execute the actions chosen by the thistle-gulch Bridge/SAGA. The Runtime application is launched from the command line using the `–runtime` flag with either the `thistle_gulch.bridge` or `run_demos` python module. Various additional flags may be provided to the Runtime when launching from the command line - see the [README](https://github.com/fablestudio/thistle-gulch) for a full list of flags.
 
 ## Basic Controls
 The default controls are based on popular “strategy” style games:
