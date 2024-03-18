@@ -7,6 +7,9 @@ You will want to make sure you have all necessary dependencies including, python
 # [Quick Start](/fablestudio/thistle-gulch)
 The README contains a Quickstart section that will setup the default SAGA using GPT-3.5-turbo.
 
+# [[Known Issues]]
+Thistle Gulch is currently under heavily development. Check here if you experience issues.
+
 # [[Runtime]] Documentation
 The Thistle Gulch Runtime is a standalone application that provides a 3D world to visualize and execute the actions chosen by SAGA and/or the thistle-gulch Bridge.
 
