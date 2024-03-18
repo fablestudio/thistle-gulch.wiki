@@ -2,7 +2,7 @@
 This project consists of __two parts that work together__: The [__Thistle Gulch Simulation__](https://fablestudio.itch.io/thistle-gulch) running in a 3D game engine we call the __"Runtime"__ and a __Python Bridge__ (referred to simply as the __"Bridge"__ from here on out) that acts similar to a client for the __Runtime__. While each CAN be run independently, ___you will need both parts___ for the system to function properly.
 
 # [[Dependencies]]
-You will want to make sure you have all necessary dependencies including, python > 3.10, poetry, OpenAI API (by default), and the itch.io app and access to the runtime before you get started.
+You will want to make sure you have all necessary dependencies including, python > 3.10, poetry, OpenAI API (by default), and the itch.io app and access to the runtime (Beta Users only for now) before you get started.
 
 # [Quick Start](/fablestudio/thistle-gulch)
 The README contains a Quickstart section that will setup the default SAGA using GPT-3.5-turbo.
