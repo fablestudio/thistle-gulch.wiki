@@ -15,7 +15,7 @@ Example: `python -m run_demos --runtime "PATH_TO_ITCHIO_DIR/ThistleGulch.exe -ag
 ## Available Flags
 * **-host \<url of host machine\>** : Host url where thistle-gulch is running (localhost by default)
 * **-port \<port id\>** : Port to send messages over (8080 by default)
-* **-agents \<space-separated list of NPC ids\>** : The characters that will use the Bridge to choose their actions. To find a character’s ID, select them in the Runtime and choose “COPY ID” (characters use a built-in scoring system to choose the next action by default)
+* **-agents \<space-separated list of NPC ids\>** : The characters that will use the Bridge to choose their actions. To find a character’s ID, select them in the Runtime and choose **COPY ID** (characters use a built-in scoring system to choose the next action by default)
 * **-no_conversations** : Disables all conversations (conversations are enabled by default)
 * **-no_simulation_block** : Don’t pause the simulation when requesting actions from the Bridge (The simulation is paused by default)
 * **-no_player_choice** : Disables the popup dialog that allows the player to choose one of the options returned by thistle-gulch (Player choice dialog is enabled by default) 
@@ -25,7 +25,7 @@ Example: `python -m run_demos --runtime "PATH_TO_ITCHIO_DIR/ThistleGulch.exe -ag
 Additional demos have been included to show various methods of overriding the default behavior of SAGA or using custom models with SAGA. To try the demos, follow the process in the quickstart above and choose one of these options below.
 
 ## List of Demos
-The source code for these demos can be found in thistle-gulch/python/demos/override_action_options.py
+The source code for these demos can be found in `thistle-gulch/python/demos/`
 
 ### SagaServer
 Runs SAGA as a server without any additional modifications. Identical in functionality to just running SAGA directly.
