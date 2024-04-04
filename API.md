@@ -29,19 +29,19 @@ Enable or disable the Bridge agent for a specific character. Enabled agents gene
 Set a character property to a new value. Characters in Thistle Gulch come with a set of pre-defined properties such as energy, description, and backstory which ultimately define the behavior of the character in the simulation via the generation of actions and conversations. For instance, changing a character's backstory alters their motivations and can lead them to make very different decisions when interacting with other characters.
 
 ### get_character_context
-Request all contextual information about a specific character and other world state which may be relevant. This includes things like available interactions, memories, conversations, current action, and many other details. This information can be used to 
+Request all contextual information about a specific character and other relevant world states. This includes things like available interactions, memories, conversations, current action, and other details. This information can be used in many different ways: construct actions using skills, use the current time to trigger an event, observe what other characters are doing or conversing about, finding available locations to travel to, etc.
 
 ### override_character_action
-Interrupt the character's current action with a new one
+Interrupt the character's current action with the one provided. An action is constructed using one of the [available skills](https://github.com/fablestudio/thistle-gulch?tab=readme-ov-file#skills-and-actions) and sent to the Runtime, which causes the character to immediately stop their current action and begin the new one. This can be useful for orchestrating a series of events over time, or in response to another action that was executed in the simulation. Keep in mind that while the action is guaranteed to start executing, other events in the simulation may still interrupt it for various reasons (e.g. energy goes to zero, character is arrested, etc.)
 
 ### focus_character
-Focusing a character shows the character UI and navigation path, and allows the player to take actions on their behalf
+Focusing a character shows the character UI and navigation path, and allows the player to take actions on their behalf. A focused character's name label is highlighted, and their chat bubble (and those of any conversation partners) will render on top of everything else. Calling focus_character with a null character id will clear the focus state. Focusing does not cause the camera to follow the character - use the follow_character command if this is desired.
 
 # Camera API
 See the [Camera Demos](https://github.com/fablestudio/thistle-gulch/blob/main/python/demos/camera_commands.py) for detailed examples.
 
 ### follow_character
-Follow a specific character with the camera
+Follow a specific character with the camera. When triggered, the camera pivot instantly moves to the given character and follows them as they navigate around the world. Calling follow_character with a null character id will cause the camera to stop following. A followed character's name label and chat bubble (and those of any conversation partners) will render on top of everything else.
 
 ### place_camera
-Place the camera at a specific position and rotation
+Place the camera with a specific position, rotation and field of view. This temporarily switches to the "God" camera mode - Press ESC or click anywhere in the screen to restore the default camera mode. Useful for programmatically moving the camera for cinematic purposes.
