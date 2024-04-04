@@ -21,26 +21,9 @@ Example: `python -m run_demos --runtime "PATH_TO_ITCHIO_DIR/ThistleGulch.exe -ag
 * **-no_player_choice** : Disables the popup dialog that allows the player to choose one of the options returned by thistle-gulch (Player choice dialog is enabled by default) 
 * **-cost_warning_threshold \<dollar amount\>** : When this dollar threshold is crossed, a warning popup will appear and the simulation will be paused. At this time, only OpenAI models are supported. (1.0 by default)
 
-# Other Available Demos
-Additional demos have been included to show various methods of overriding the default behavior of SAGA or using custom models with SAGA. To try the demos, follow the process in the quickstart above and choose one of these options below.
+# Demos
+A suite of demos has been included to showcase how to override the default behavior of SAGA, integrate custom models, and utilize various API calls to customize the simulation for different scenarios. To try the demos, follow the process in the [Quickstart](https://github.com/fablestudio/thistle-gulch?tab=readme-ov-file#quick-start) and choose one of the provided options. To explore the demos in depth and see how they work, check out the source code on Github: https://github.com/fablestudio/thistle-gulch/tree/main/python/demos
 
-## List of Demos
-The source code for these demos can be found in `thistle-gulch/python/demos/`
-
-### SagaServer
-Runs SAGA as a server without any additional modifications. Identical in functionality to just running SAGA directly.
-
-### PrintActionsAndPickFirst
-Prints the options returned by SAGA and automatically chooses the first option for the Runtime to execute.
-
-### SkipSagaAlwaysDoTheDefaultAction
-Skips sending the SAGA request completely, and just chooses the default option given by the Runtime.
-
-### ReplaceContextWithYamlDump
-Formats the prompt context as a YAML string before sending it to SAGA.
-
-### UseLlama2Model
-Uses the Llama2 model as the LLM instead of OpenAI when choosing actions and generating conversations.
 
 ## Extending the Demos
 The simplest way to extend this project for your own use case is to copy and paste one of the demo classes. We recommend creating a new python file for your class to make future updates easy to rebase.
