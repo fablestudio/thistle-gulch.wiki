@@ -16,7 +16,7 @@ The Thistle Gulch Runtime is a standalone application that provides a 3D world t
 # [[Bridge]] Documentation
 The Bridge also leverages our [open-source SAGA python library](https://github.com/fablestudio/fable-saga) to generate actions and conversations. The Bridge allows many aspects of the simulation to be customized or overridden by manipulating the metadata and/or prompts that are sent to SAGA. 
 
-# [[API Documentation]] Documentation
+# [[API]] Documentation
 The Bridge also leverages our [open-source SAGA python library](https://github.com/fablestudio/fable-saga) to generate actions and conversations. The Bridge allows many aspects of the simulation to be customized or overridden by manipulating the metadata and/or prompts that are sent to SAGA. 
 
 # Costs and Licenses
