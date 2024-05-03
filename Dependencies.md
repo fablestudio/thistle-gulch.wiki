@@ -3,7 +3,6 @@ Installing Dependencies
 
 Python on Windows
 ----
-Install Python 3.10
 * Download and Install [Python 3.10.0](https://www.python.org/downloads/release/python-3100/) (3.8 and 3.9 may also work if you already have them installed)
 * Add python to your **Path** system environment variable if you didn't already choose that option during the installation process. (e.g. `C:\Python\Python310`)
 
