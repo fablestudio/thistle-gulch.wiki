@@ -3,9 +3,9 @@ Installing Dependencies
 
 Python on Windows
 ----
-Install Python 3.11.4
-* Download and Install [Python 3.11.4](https://www.python.org/downloads/release/python-3114/) (earlier Python 3 versions may also work)
-* Add python to your **Path** environment variable if you didn't already choose that option. (e.g. `C:\Python\Python311`)
+Install Python 3.10
+* Download and Install [Python 3.10.0](https://www.python.org/downloads/release/python-3100/) (3.8 and 3.9 may also work if you already have them installed)
+* Add python to your **Path** system environment variable if you didn't already choose that option during the installation process. (e.g. `C:\Python\Python310`)
 
 Python on OSX and Linux
 ---
@@ -14,8 +14,8 @@ This is generally easier but platform specific. We recommend using homebrew on O
 Install Poetry and Dependencies
 -----
 * Download and install the latest [Poetry](https://python-poetry.org/docs/#installing-with-the-official-installer)
-* Add poetry to your **Path** environment variable (e.g. `C:\Users\Username\AppData\Roaming\pypoetry\venv\Scripts`)
-* Run this command in the `thistle-gulch/python` folder: `poetry install`
+* Add poetry to your **Path** system environment variable (e.g. `C:\Users\Username\AppData\Roaming\pypoetry\venv\Scripts`)
+* Run this command in any shell to verify your installation version `poetry about`
 
 Configure OpenAI
 ---------
